@@ -1,4 +1,4 @@
-Welcome to the TrollPlus wiki!
+Welcome to the TrollPlus wiki! Here you will find everything you need to know about TrollPlus.
 
 ## How to install TrollPlus
 
@@ -18,3 +18,23 @@ Permissions can be found [here](https://github.com/Gaming12846/TrollPlus/wiki/Pe
 
 Credits can be found [here](https://github.com/Gaming12846/TrollPlus/wiki/Credits).
 
+## To-do list
+
+The to-do list can be found [here](https://github.com/Gaming12846/TrollPlus/wiki/To%E2%80%90do-list).
+
+## Notes
+
+- Always create a new configuration when updating!
+- The plugin collects anonymous statistics if you do not deactivate them. To see the statistics,
+  visit [bStats](https://bstats.org/plugin/bukkit/TrollPlus).
+
+## Do you need help, have found an bug or you have any suggestions?
+
+Feel free to send me a message on [SpigotMC](https://www.spigotmc.org/members/gaming12846.305963/) or add me on Discord
+at **jonathan2404**.
+
+Bugs and suggestions should be reported
+by [opening a ticket on GitHub](https://github.com/Gaming12846/TrollPlus/issues).
+
+It took me a while to create this plugin. So if you find it useful or fun, I would appreciate a nice review on SpigotMC
+and a star on GitHub.
