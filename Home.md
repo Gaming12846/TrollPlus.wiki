@@ -24,7 +24,7 @@ The to-do list can be found [here](https://github.com/Gaming12846/TrollPlus/wiki
 
 ## Notes
 
-- Always create or update your configuration when you update the plugin
+- Always create or update your configuration when you update the plugin.
 - The plugin collects anonymous statistics if you do not deactivate them. To see the statistics,
   visit [bStats](https://bstats.org/plugin/bukkit/TrollPlus).
 
