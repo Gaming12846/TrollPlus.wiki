@@ -30,11 +30,8 @@ The to-do list can be found [here](https://github.com/Gaming12846/TrollPlus/wiki
 
 ## Do you need help, have found an bug or you have any suggestions?
 
-Feel free to send me a message on [SpigotMC](https://www.spigotmc.org/members/gaming12846.305963/) or add me on Discord
-at **jonathan2404**.
+Feel free to send me a message on [CurseForge](https://www.curseforge.com/members/gaming12846/projects) or [SpigotMC](https://www.spigotmc.org/members/gaming12846.305963).
 
-Bugs and suggestions should be reported
-by [opening a ticket on GitHub](https://github.com/Gaming12846/TrollPlus/issues).
+Bugs and suggestions should be reported by [opening a ticket on GitHub](https://github.com/Gaming12846/TrollPlus/issues).
 
-It took me a while to create this plugin. So if you find it useful or fun, I would appreciate a nice review on SpigotMC
-and a star on GitHub.
+It took me a while to create this plugin. So if you find it useful or fun, I would appreciate a nice review on SpigotMC, CurseForge and a star on GitHub.
