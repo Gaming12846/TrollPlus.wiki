@@ -18,10 +18,6 @@ Permissions can be found [here](https://github.com/Gaming12846/TrollPlus/wiki/Pe
 
 Credits can be found [here](https://github.com/Gaming12846/TrollPlus/wiki/Credits).
 
-## To-do list
-
-The to-do list can be found [here](https://github.com/Gaming12846/TrollPlus/wiki/To%E2%80%90do-list).
-
 ## Notes
 
 - Always create or update your configuration when you update the plugin.
