@@ -31,7 +31,7 @@ Acknowledgments and credits for TrollPlus can be found on the [Credits page](htt
 
 ## Need Help or Want to Report a Bug?
 
-* **For General Help and Suggestions**: Send me a message on [SpigotMC](https://www.spigotmc.org/members/gaming12846.305963) or [CurseForge](https://www.curseforge.com/members/gaming12846) or .
+* **For General Help and Suggestions**: Send me a message on [SpigotMC](https://www.spigotmc.org/members/gaming12846.305963) or [CurseForge](https://www.curseforge.com/members/gaming12846) or.
 * **To Report Bugs or Issues**: Open a ticket on [GitHub](https://github.com/Gaming12846/TrollPlus/issues).
 
 ## Show Your Support
