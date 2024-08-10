@@ -1,5 +1,10 @@
-This page shows all credits. Thank you for your help!
+I would like to extend my heartfelt thanks to everyone who contributed to TrollPlus. Your support and contributions are greatly appreciated!
 
 ## Translations
 
-* **Simplified Chinese language** - ranyouHigh and Stars
+* **Simplified Chinese language**
+  - **Contributors**: ranyouHigh, Stars, xiaozhu2007
+* **Traditional Chinese**
+   - **Contributors**: Stars
+
+Thank you for your dedication and help in making TrollPlus accessible to a broader audience!
