@@ -1,3 +1,5 @@
+# Welcome to the TrollPlus Wiki!
+
 This wiki provides all the essential information you need to get started with TrollPlus, from installation to permissions and troubleshooting.
 
 ## Installation Guide
